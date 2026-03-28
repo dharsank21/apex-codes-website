@@ -1,0 +1,83 @@
+:root {
+    --bg: #f5f5f7;
+    --card: rgba(255, 255, 255, 0.6);
+    --text: #1d1d1f;
+    --accent: #0071e3;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #e0e7ff, #f5f5f7);
+    color: var(--text);
+}
+
+.dark {
+    --bg: #0f172a;
+    --card: rgba(30, 41, 59, 0.6);
+    --text: white;
+    background: linear-gradient(135deg, #020617, #0f172a);
+}
+
+.sidebar {
+    width: 200px;
+    height: 100vh;
+    background: white;
+    position: fixed;
+    padding: 20px;
+}
+
+.nav-item {
+    padding: 10px;
+    margin: 5px 0;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.nav-item.active {
+    background: var(--accent);
+    color: white;
+}
+
+.main-content {
+    margin-left: 220px;
+    padding: 20px;
+}
+
+.card {
+    background: var(--card);
+    backdrop-filter: blur(20px);
+    padding: 20px;
+    border-radius: 15px;
+    margin: 10px 0;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+button {
+    background: var(--accent);
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+#toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: black;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    display: none;
+}

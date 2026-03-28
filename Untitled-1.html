@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClubNexus</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <div id="app">
+        <nav class="sidebar">
+            <h2>⚡ ClubNexus</h2>
+            <div class="nav-item active" data-view="dashboard">Dashboard</div>
+            <div class="nav-item" data-view="events">Events</div>
+            <div class="nav-item" data-view="gamification">Rewards</div>
+            <div class="nav-item" data-view="members">Members</div>
+        </nav>
+
+        <main class="main-content">
+            <header>
+                <input id="search" placeholder="Search events...">
+                <button onclick="toggleDark()">🌙</button>
+                <span id="username"></span>
+            </header>
+
+            <div id="view-mount"></div>
+        </main>
+    </div>
+
+    <div id="toast"></div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
